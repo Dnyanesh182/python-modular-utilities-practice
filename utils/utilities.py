@@ -1,10 +1,10 @@
-import sys
+import random
 
-def get_command_arguments():
-    return sys.argv
+def generate_random_number(start, end):
+    return random.randint(start, end)
 
-def get_python_version():
-    return sys.version
+def random_choice(items):
+    return random.choice(items)
 
-def get_platform_info():
-    return sys.platform
+def roll_dice():
+    return random.randint(1, 6)

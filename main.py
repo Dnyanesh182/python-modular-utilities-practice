@@ -1,9 +1,8 @@
-from utils.utilities import get_command_arguments, get_python_version, get_platform_info
+from utils.utilities import generate_random_number, random_choice, roll_dice
 
-print("Command Line Arguments:", get_command_arguments())
+print("Random Number:", generate_random_number(1, 100))
 
-print("\nPython Version:")
-print(get_python_version())
+items = ["apple", "banana", "orange", "mango"]
+print("Random Choice:", random_choice(items))
 
-print("\nPlatform Information:")
-print(get_platform_info())
+print("Dice Roll Result:", roll_dice())
