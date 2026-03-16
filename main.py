@@ -1,8 +1,12 @@
-from utils.utilities import generate_random_number, random_choice, roll_dice
+from utils.utilities import get_current_datetime, format_datetime, calculate_days_between
+from datetime import datetime
 
-print("Random Number:", generate_random_number(1, 100))
+current_time = get_current_datetime()
 
-items = ["apple", "banana", "orange", "mango"]
-print("Random Choice:", random_choice(items))
+print("Current Date and Time:", current_time)
+print("Formatted DateTime:", format_datetime(current_time))
 
-print("Dice Roll Result:", roll_dice())
+date1 = datetime(2024, 1, 1)
+date2 = datetime(2024, 12, 31)
+
+print("Days Between:", calculate_days_between(date1, date2))

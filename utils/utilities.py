@@ -1,10 +1,10 @@
-import random
+from datetime import datetime
 
-def generate_random_number(start, end):
-    return random.randint(start, end)
+def get_current_datetime():
+    return datetime.now()
 
-def random_choice(items):
-    return random.choice(items)
+def format_datetime(dt):
+    return dt.strftime("%Y-%m-%d %H:%M:%S")
 
-def roll_dice():
-    return random.randint(1, 6)
+def calculate_days_between(date1, date2):
+    return abs((date2 - date1).days)
