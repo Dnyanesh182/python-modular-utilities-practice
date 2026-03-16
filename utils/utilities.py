@@ -1,16 +1,14 @@
-def greet(name):
-    return f"Hello {name}, welcome to the modular system."
+import os
 
-def multiply(a, b):
-    return a * b
+def show_current_directory():
+    return os.getcwd()
 
+def list_files():
+    return os.listdir()
 
-if __name__ == "__main__":
-    print("Utility module is running as a script")
-
-    name = input("Enter your name: ")
-    print(greet(name))
-
-    num1 = int(input("Enter first number: "))
-    num2 = int(input("Enter second number: "))
-    print("Multiplication:", multiply(num1, num2))
+def create_directory(dir_name):
+    if not os.path.exists(dir_name):
+        os.mkdir(dir_name)
+        return f"Directory '{dir_name}' created."
+    else:
+        return f"Directory '{dir_name}' already exists."
