@@ -1,12 +1,7 @@
-from utils.utilities import get_current_datetime, format_datetime, calculate_days_between
-from datetime import datetime
+from utils.utilities import inspect_module, module_help
 
-current_time = get_current_datetime()
+print("Available functions in math module:")
+print(inspect_module())
 
-print("Current Date and Time:", current_time)
-print("Formatted DateTime:", format_datetime(current_time))
-
-date1 = datetime(2024, 1, 1)
-date2 = datetime(2024, 12, 31)
-
-print("Days Between:", calculate_days_between(date1, date2))
+print("\nHelp for sqrt function:")
+module_help()
