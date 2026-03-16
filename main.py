@@ -1,10 +1,9 @@
-from utils.utilities import show_current_directory, list_files, create_directory
+from utils.utilities import get_command_arguments, get_python_version, get_platform_info
 
-print("Current Directory:", show_current_directory())
+print("Command Line Arguments:", get_command_arguments())
 
-print("\nFiles in Directory:")
-print(list_files())
+print("\nPython Version:")
+print(get_python_version())
 
-dir_name = input("\nEnter directory name to create: ")
-
-print(create_directory(dir_name))
+print("\nPlatform Information:")
+print(get_platform_info())
