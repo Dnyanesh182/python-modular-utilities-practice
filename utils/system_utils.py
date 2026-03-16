@@ -1,7 +1,19 @@
+import os
 import sys
+import logging
+from datetime import datetime
 
-def python_version():
-    return sys.version
+logging.basicConfig(
+    filename="system.log",
+    level=logging.INFO,
+    format="%(asctime)s - %(levelname)s - %(message)s"
+)
 
-def platform_info():
-    return sys.platform
+def log_system_info():
+    logging.info("Program started")
+
+    logging.info(f"Current Directory: {os.getcwd()}")
+    logging.info(f"Python Version: {sys.version}")
+    logging.info(f"Current Time: {datetime.now()}")
+
+    return "System information logged successfully."

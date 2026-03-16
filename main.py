@@ -1,13 +1,5 @@
-from utils.file_utils import list_files, current_directory
-from utils.system_utils import python_version, platform_info
+from utils.system_utils import log_system_info
 
-print("Current Directory:", current_directory())
+message = log_system_info()
 
-print("\nFiles:")
-print(list_files())
-
-print("\nPython Version:")
-print(python_version())
-
-print("\nPlatform:")
-print(platform_info())
+print(message)
